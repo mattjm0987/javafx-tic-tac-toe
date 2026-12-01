@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 01 15:05:06 EST 2026
+comment0.target=NewPlayer
+comment1.params=name symbol
+comment1.target=NewPlayer(java.lang.String, java.lang.String)
+comment2.target=java.lang.String toString()
+numComments=3
